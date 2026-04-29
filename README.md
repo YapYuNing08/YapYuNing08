@@ -1,6 +1,6 @@
 # Hi there, I'm Yu Ning 👋
 
-### A passionate software developer based in Selangor, Malaysia 
+### A tech student based in Selangor | Writing code at 3 a.m. and wondering why it works the next day
 
 [![Visit My Website](https://img.shields.io/badge/🌐_Visit_My_Personal_Website-181717?style=for-the-badge)](https://www.yuningtech.my/)
 
